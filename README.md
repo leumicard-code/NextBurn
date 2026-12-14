@@ -1,4 +1,6 @@
 # NextBurn V2.0 — Modern UEFI USB Creator
+<img width="510" height="988" alt="6yyy" src="https://github.com/user-attachments/assets/c35c1ff4-f364-475a-8616-f57eec97411d" />
+
 
 **Modern Rust + GTK 4 + libadwaita UEFI USB Creator**
 **Built for blazing speed, safety & zero bloat**
